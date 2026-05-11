@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Roomly Palette -->
+    <color name="primaryColor">#2D3436</color>
+    <color name="primaryLightColor">#636E72</color>
+    <color name="primaryDarkColor">#000000</color>
+    <color name="secondaryColor">#0984E3</color>
+    <color name="secondaryLightColor">#74B9FF</color>
+    <color name="secondaryDarkColor">#0056B3</color>
+
+    <color name="background">#F5F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#D63031</color>
+
+    <color name="textPrimary">#2D3436</color>
+    <color name="textSecondary">#636E72</color>
+
+    <color name="statusAvailable">#00B894</color>
+    <color name="statusOccupied">#D63031</color>
+    <color name="statusMaintenance">#FDCB6E</color>
+</resources>
